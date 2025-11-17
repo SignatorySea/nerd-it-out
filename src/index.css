@@ -1,0 +1,237 @@
+/* ------------------------------
+   GLOBAL STYLING
+--------------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0d3b3a; /* dark cyan / teal */
+  color: #e6e6e6;            /* soft white-gray */
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+/* Page container */
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding-top: 20px;
+}
+
+/* Links */
+a {
+  color: #8de0dd;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* ------------------------------
+   BUTTONS
+--------------------------------*/
+button {
+  background-color: #1a5f5c;
+  color: #ffffff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background-color: #157875;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* Delete button variant */
+button.delete {
+  background-color: #822626;
+}
+button.delete:hover {
+  background-color: #a13333;
+}
+
+/* ------------------------------
+   INPUTS & TEXTAREAS
+--------------------------------*/
+input,
+textarea {
+  background-color: #0f2f2e;
+  color: #e6e6e6;
+  border: 1px solid #1a4e4c;
+  padding: 10px;
+  border-radius: 8px;
+  width: 100%;
+  font-size: 1rem;
+  margin-bottom: 12px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #9fb7b6;
+}
+
+/* Form container */
+.form-box {
+  background-color: #114b4a;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+  margin-bottom: 20px;
+}
+
+/* ------------------------------
+   FEED POST CARDS
+--------------------------------*/
+.post-card {
+  background-color: #114b4a;
+  padding: 16px;
+  border-radius: 12px;
+  margin: 15px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+  border: 2px solid rgba(0, 4, 255, 0.507); /* cyan outline */
+  transition: transform 0.15s ease, 
+              box-shadow 0.15s ease,
+              border-color 0.2s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  border-color: rgba(137, 206, 206, 0.911); /* brighter on hover */
+}
+
+
+.post-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.post-meta {
+  font-size: 0.85rem;
+  color: #c8d1d1;
+}
+
+/* ------------------------------
+   POST PAGE (DETAIL)
+--------------------------------*/
+.post-page {
+  background-color: #114b4a;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.5);
+}
+
+.post-page-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.post-page-meta {
+  font-size: 0.9rem;
+  color: #bcd0cf;
+  margin-bottom: 16px;
+}
+
+.post-page-image {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+
+/* ------------------------------
+   COMMENTS
+--------------------------------*/
+.comment-box {
+  margin-top: 25px;
+}
+
+.comment {
+  background-color: #0d3b3a;
+  border-left: 4px solid #1a7c79;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 12px;
+  color: #dcdcdc;
+}
+
+.comment-author {
+  font-weight: bold;
+  color: #bce0df;
+}
+
+.comment-date {
+  font-size: 0.75rem;
+  color: #94a7a7;
+}
+
+/* ------------------------------
+   UTILITY CLASSES
+--------------------------------*/
+.text-center {
+  text-align: center;
+}
+
+.mt-1 { margin-top: 0.5rem; }
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.5rem; }
+
+.mb-1 { margin-bottom: 0.5rem; }
+.mb-2 { margin-bottom: 1rem; }
+.mb-3 { margin-bottom: 1.5rem; }
+
+/* ------------------------------
+    NAV BAR
+--------------------------------*/
+.navbar {
+  background-color: #114b4a;   /* dark cyan bar */
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;   /* pushes right item to the end */
+  border-bottom: 2px solid #1a4e4c;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-left a {
+  color: #e6e6e6;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+
+.nav-right button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  background-color: #1a5f5c;
+  color: white;
+  font-size: 1rem;
+}
+
+.nav-right button:hover {
+  background-color: #157875;
+}
